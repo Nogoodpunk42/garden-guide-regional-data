@@ -1,0 +1,453 @@
+{
+  "catalogPack": "Woodland and border perennials",
+  "sourceLabel": "NC State Extension Gardener Plant Toolbox",
+  "sourceUrl": "https://plants.ces.ncsu.edu/plants/",
+  "reviewedAt": "December 2026",
+  "plants": [
+    {
+      "id": "wild_geranium",
+      "name": "Wild geranium",
+      "botanical": "Geranium maculatum",
+      "type": "flower",
+      "light": [
+        "part_shade",
+        "full_sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam",
+        "clay",
+        "sandy"
+      ],
+      "minZone": 3,
+      "maxZone": 11,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 45,
+      "heightCm": 45,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "groundcover",
+        "low_maintenance"
+      ],
+      "blurb": "Pink to lilac spring flowers rise above deeply cut leaves in woodland beds.",
+      "tips": [
+        "Choose soil rich in organic matter, especially in light shade.",
+        "Keep the soil moist if growing in full sun."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Geranium maculatum",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/geranium-maculatum/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "foamflower",
+      "name": "Foamflower",
+      "botanical": "Tiarella cordifolia",
+      "type": "groundcover",
+      "light": [
+        "part_shade",
+        "shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam"
+      ],
+      "minZone": 3,
+      "maxZone": 8,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 45,
+      "heightCm": 30,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "groundcover",
+        "low_maintenance"
+      ],
+      "blurb": "Slender runners spread beneath airy clusters of white flowers in shady beds.",
+      "tips": [
+        "Keep humus-rich soil moist through dry weather.",
+        "Let new plantlets root for at least two growing seasons before separating them."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Tiarella cordifolia",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/tiarella-cordifolia/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "woodland_stonecrop",
+      "name": "Woodland stonecrop",
+      "botanical": "Sedum ternatum",
+      "type": "groundcover",
+      "light": [
+        "part_shade",
+        "shade",
+        "full_sun"
+      ],
+      "water": "low",
+      "soil": [
+        "rocky",
+        "sandy",
+        "clay"
+      ],
+      "minZone": 3,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "high",
+      "drought": true,
+      "spacingCm": 30,
+      "heightCm": 15,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "groundcover",
+        "low_maintenance"
+      ],
+      "blurb": "A creeping mat of succulent leaves carries small white flowers above rocks and edges.",
+      "tips": [
+        "Choose a spot with good drainage and allow the stems to root as they spread.",
+        "Try rooting a fallen leaf to start a new patch."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Sedum ternatum",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/sedum-ternatum/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "virginia_bluebells",
+      "name": "Virginia bluebells",
+      "botanical": "Mertensia virginica",
+      "type": "flower",
+      "light": [
+        "part_shade",
+        "shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam"
+      ],
+      "minZone": 3,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 45,
+      "heightCm": 60,
+      "difficulty": "moderate",
+      "purposes": [
+        "flowers",
+        "pollinators"
+      ],
+      "blurb": "Pink buds open into hanging blue bells in spring. The leaves disappear by midsummer.",
+      "tips": [
+        "Use moist, humus-rich soil in shade beneath trees or shrubs.",
+        "Pair with later-emerging perennials to fill the gap in summer."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Mertensia virginica",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/mertensia-virginica/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "fringed_bleeding_heart",
+      "name": "Fringed bleeding heart",
+      "botanical": "Dicentra eximia",
+      "type": "flower",
+      "light": [
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam"
+      ],
+      "minZone": 3,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 60,
+      "heightCm": 45,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "Pink heart-shaped flowers hang above finely divided foliage. Bloom may pause during summer heat.",
+      "tips": [
+        "Give it dappled light and a rich, moist soil.",
+        "Avoid spots that stay waterlogged during winter."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Dicentra eximia",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/dicentra-eximia/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "creeping_jacobs_ladder",
+      "name": "Creeping Jacob's ladder",
+      "botanical": "Polemonium reptans",
+      "type": "flower",
+      "light": [
+        "part_shade",
+        "full_sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam"
+      ],
+      "minZone": 3,
+      "maxZone": 8,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "low",
+      "drought": false,
+      "spacingCm": 90,
+      "heightCm": 90,
+      "difficulty": "moderate",
+      "purposes": [
+        "flowers",
+        "pollinators"
+      ],
+      "blurb": "Paired leaflets resemble the rungs of a ladder. The plant spreads by seed and underground stems.",
+      "tips": [
+        "Choose a cool, partly shaded spot away from intense heat.",
+        "Keep loam moist and well drained. Drought can cause dormancy."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Polemonium reptans",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/polemonium-reptans/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "eastern_bluestar",
+      "name": "Eastern bluestar",
+      "botanical": "Amsonia tabernaemontana",
+      "type": "flower",
+      "light": [
+        "full_sun",
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "clay",
+        "loam",
+        "sandy"
+      ],
+      "minZone": 3,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": true,
+      "spacingCm": 90,
+      "heightCm": 90,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "Pale blue, star-shaped blooms top upright clumps that broaden as they mature.",
+      "tips": [
+        "Give it enough sun to keep the stems upright.",
+        "Trim stems after flowering for a more rounded shape."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Amsonia tabernaemontana",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/amsonia-tabernaemontana/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "american_alumroot",
+      "name": "American alumroot",
+      "botanical": "Heuchera americana",
+      "type": "flower",
+      "light": [
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam"
+      ],
+      "minZone": 4,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": true,
+      "spacingCm": 45,
+      "heightCm": 90,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "Marbled or brightly veined leaves form low mounds beneath slender flowering stems.",
+      "tips": [
+        "Choose a partly shaded bed with rich, moist soil.",
+        "Divide clumps every three to four years in spring or fall."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Heuchera americana",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/heuchera-americana/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "narrowleaf_blue_eyed_grass",
+      "name": "Narrowleaf blue-eyed grass",
+      "botanical": "Sisyrinchium angustifolium",
+      "type": "flower",
+      "light": [
+        "full_sun",
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam",
+        "clay",
+        "sandy"
+      ],
+      "minZone": 4,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 30,
+      "heightCm": 60,
+      "difficulty": "moderate",
+      "purposes": [
+        "flowers",
+        "pollinators"
+      ],
+      "blurb": "This iris relative forms fans of narrow leaves and produces blue to violet flowers.",
+      "tips": [
+        "Plant several together so the small blooms stand out.",
+        "Use a moist meadow edge or similar spot that stays evenly watered."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Sisyrinchium angustifolium",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "foxglove_beardtongue",
+      "name": "Foxglove beardtongue",
+      "botanical": "Penstemon digitalis",
+      "type": "flower",
+      "light": [
+        "full_sun",
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam",
+        "clay",
+        "sandy"
+      ],
+      "minZone": 3,
+      "maxZone": 8,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": true,
+      "spacingCm": 60,
+      "heightCm": 120,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "White tubular flowers attract bees and hummingbirds from late spring into early summer.",
+      "tips": [
+        "Group plants in a sunny border or light shade.",
+        "Choose well-drained soil, especially in clay."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Penstemon digitalis",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/penstemon-digitalis/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "false_sunflower",
+      "name": "False sunflower",
+      "botanical": "Heliopsis helianthoides",
+      "type": "flower",
+      "light": [
+        "full_sun",
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "loam",
+        "clay",
+        "sandy"
+      ],
+      "minZone": 3,
+      "maxZone": 9,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "high",
+      "drought": true,
+      "spacingCm": 120,
+      "heightCm": 185,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "Tall clumps of golden daisy-like flowers provide summer color and seed for songbirds.",
+      "tips": [
+        "Give this tall perennial space at the back of a sunny border.",
+        "Cut a few flowers for arrangements and leave others to set seed."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Heliopsis helianthoides",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/heliopsis-helianthoides/",
+      "reviewedAt": "December 2026"
+    },
+    {
+      "id": "new_york_aster",
+      "name": "New York aster",
+      "botanical": "Symphyotrichum novi-belgii",
+      "type": "flower",
+      "light": [
+        "full_sun",
+        "part_shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "sandy",
+        "loam",
+        "clay"
+      ],
+      "minZone": 4,
+      "maxZone": 8,
+      "frost": "hardy",
+      "season": "any",
+      "heat": "medium",
+      "drought": false,
+      "spacingCm": 60,
+      "heightCm": 150,
+      "difficulty": "easy",
+      "purposes": [
+        "flowers",
+        "pollinators",
+        "low_maintenance"
+      ],
+      "blurb": "An upright fall bloomer that draws bees and butterflies and hosts pearl crescent caterpillars.",
+      "tips": [
+        "Choose a sunny position with moist, well-drained soil.",
+        "Check cultivar height before deciding where to place it in a border."
+      ],
+      "sourceLabel": "NC State Extension Gardener Plant Toolbox · Symphyotrichum novi-belgii",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/symphyotrichum-novi-belgii/",
+      "reviewedAt": "December 2026"
+    }
+  ]
+}
